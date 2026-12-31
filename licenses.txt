@@ -1,0 +1,1033 @@
+MIT license
+===========
+
+Copyright (c) 2017 sql.js authors (see AUTHORS)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+# Some portions of the Makefile taken from:
+Copyright 2017 Ryusei Yamaguchi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+The MIT License (MIT)
+
+Copyright (c) 2015 Bodymovin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Google Inc.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright (c) 2011-2012, Jovanny Lemonad (jovanny.ru), with Reserved Font Name "Russo"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+    MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+
+red_heart
+https://cdn.changes.tg/gifts/originals/5170145012310081615/Original.png
+https://cdn.changes.tg/gifts/originals/5170145012310081615/Original.tgs
+
+birthday_cake
+https://cdn.changes.tg/gifts/originals/5170144170496491616/Original.png
+https://cdn.changes.tg/gifts/originals/5170144170496491616/Original.tgs
+
+rose
+https://cdn.changes.tg/gifts/originals/5168103777563050263/Original.png
+https://cdn.changes.tg/gifts/originals/5168103777563050263/Original.tgs
+
+wrapped_gift
+https://cdn.changes.tg/gifts/originals/5170250947678437525/Original.png
+https://cdn.changes.tg/gifts/originals/5170250947678437525/Original.tgs
+
+rocket
+https://cdn.changes.tg/gifts/originals/5170564780938756245/Original.png
+https://cdn.changes.tg/gifts/originals/5170564780938756245/Original.tgs
+
+teddy_bear
+https://cdn.changes.tg/gifts/originals/5170233102089322756/Original.png
+https://cdn.changes.tg/gifts/originals/5170233102089322756/Original.tgs
+
+ring
+https://cdn.changes.tg/gifts/originals/5170690322832818290/Original.png
+https://cdn.changes.tg/gifts/originals/5170690322832818290/Original.tgs
+
+trophy
+https://cdn.changes.tg/gifts/originals/5168043875654172773/Original.png
+https://cdn.changes.tg/gifts/originals/5168043875654172773/Original.tgs
+
+cap
+https://cdn.changes.tg/gifts/models/Durov%27s%20Cap/png/Shadow.png
+https://cdn.changes.tg/gifts/models/Durov%27s%20Cap/Shadow.tgs
+
+parfum
+https://cdn.changes.tg/gifts/models/Love%20Potion/png/Molten%20Gold.png
+https://cdn.changes.tg/gifts/models/Love%20Potion/Molten%20Gold.tgs
+
+gem_stone
+https://cdn.changes.tg/gifts/models/Ion%20Gem/png/Girl%20Power.png
+https://cdn.changes.tg/gifts/models/Ion%20Gem/Girl%20Power.tgs
+
+crown
+https://cdn.changes.tg/gifts/models/Astral%20Shard/png/Moonstone.png
+https://cdn.changes.tg/gifts/models/Astral%20Shard/Moonstone.tgs
+
+PlushPepe
+https://cdn.changes.tg/gifts/models/Plush%20Pepe/Pumpkin.tgs
+https://cdn.changes.tg/gifts/models/Plush%20Pepe/png/Pumpkin.png
+
+PreciousPeach
+https://cdn.changes.tg/gifts/models/Precious%20Peach/Bumblebee.tgs
+https://cdn.changes.tg/gifts/models/Precious%20Peach/png/Bumblebee.png
+
+MagicPotion
+https://cdn.changes.tg/gifts/models/Magic%20Potion/Heartbreaker.tgs
+https://cdn.changes.tg/gifts/models/Magic%20Potion/png/Heartbreaker.png
+
+HeartLocket
+https://cdn.changes.tg/gifts/models/Heart%20Locket/Valentine.tgs
+https://cdn.changes.tg/gifts/models/Heart%20Locket/png/Valentine.png
+
+EternalRose
+https://cdn.changes.tg/gifts/models/Eternal%20Rose/Moonstone.tgs
+https://cdn.changes.tg/gifts/models/Eternal%20Rose/png/Moonstone.png
+AlgorithmCup
+https://cdn.changes.tg/gifts/models/Algorithm%20Cup/png/Gold.png
+https://cdn.changes.tg/gifts/models/Algorithm%20Cup/Gold.tgs
+
+ArtisanBrick
+https://cdn.changes.tg/gifts/models/Artisan%20Brick/png/Retro%20Player.png
+https://cdn.changes.tg/gifts/models/Artisan%20Brick/Retro%20Player.tgs
+
+BDayCandle
+https://cdn.changes.tg/gifts/models/B-Day%20Candle/png/Blue%20Caramel.png
+https://cdn.changes.tg/gifts/models/B-Day%20Candle/Blue%20Caramel.tgs
+
+BerryBox
+https://cdn.changes.tg/gifts/models/Berry%20Box/png/Purple%20Ribbon.png
+https://cdn.changes.tg/gifts/models/Berry%20Box/Purple%20Ribbon.tgs
+
+BigYear
+https://cdn.changes.tg/gifts/models/Big%20Year/png/Van%20Gogh.png
+https://cdn.changes.tg/gifts/models/Big%20Year/Van%20Gogh.tgs
+
+BlingBinky
+https://cdn.changes.tg/gifts/models/Bling%20Binky/png/Illuminati.png
+https://cdn.changes.tg/gifts/models/Bling%20Binky/Illuminati.tgs
+
+BondedRing
+https://cdn.changes.tg/gifts/models/Bonded%20Ring/png/Spectrum.png
+https://cdn.changes.tg/gifts/models/Bonded%20Ring/Spectrum.tgs
+
+BowTie
+https://cdn.changes.tg/gifts/models/Bow%20Tie/png/Squid%20Tie.png
+https://cdn.changes.tg/gifts/models/Bow%20Tie/Squid%20Tie.tgs
+
+BunnyMuffin
+https://cdn.changes.tg/gifts/models/Bunny%20Muffin/png/Mr.%20Souffle.png
+https://cdn.changes.tg/gifts/models/Bunny%20Muffin/Mr.%20Souffle.tgs
+
+CandyCane
+https://cdn.changes.tg/gifts/models/Candy%20Cane/png/Silver%20Frost.png
+https://cdn.changes.tg/gifts/models/Candy%20Cane/Silver%20Frost.tgs
+
+ChillFlame
+https://cdn.changes.tg/gifts/models/Chill%20Flame/png/Satis-fire.png
+https://cdn.changes.tg/gifts/models/Chill%20Flame/Satis-fire.tgs
+
+CloverPin
+https://cdn.changes.tg/gifts/models/Clover%20Pin/png/Ice%20Cream.png
+https://cdn.changes.tg/gifts/models/Clover%20Pin/Ice%20Cream.tgs
+
+CookieHeart
+https://cdn.changes.tg/gifts/models/Cookie%20Heart/png/Chilled.png
+https://cdn.changes.tg/gifts/models/Cookie%20Heart/Chilled.tgs
+
+CreamyBowl
+https://cdn.changes.tg/gifts/models/Creamy%20Bowl/png/Silver%20Spoon.png
+https://cdn.changes.tg/gifts/models/Creamy%20Bowl/Silver%20Spoon.tgs
+
+CrystalBall
+https://cdn.changes.tg/gifts/models/Crystal%20Ball/png/Death%20Wish.png
+https://cdn.changes.tg/gifts/models/Crystal%20Ball/Death%20Wish.tgs
+
+CupidCharm
+https://cdn.changes.tg/gifts/models/Cupid%20Charm/png/Obsidian.png
+https://cdn.changes.tg/gifts/models/Cupid%20Charm/Obsidian.tgs
+
+DeskCalendar
+https://cdn.changes.tg/gifts/models/Desk%20Calendar/png/June.png
+https://cdn.changes.tg/gifts/models/Desk%20Calendar/June.tgs
+
+DiamondRing
+https://cdn.changes.tg/gifts/models/Diamond%20Ring/png/Graffiti.png
+https://cdn.changes.tg/gifts/models/Diamond%20Ring/Graffiti.tgs
+
+DurovsGlasses
+https://cdn.changes.tg/gifts/models/Durov%27s%20Glasses/png/Thug%20Life.png
+https://cdn.changes.tg/gifts/models/Durov%27s%20Glasses/Thug%20Life.tgs
+
+EasterEgg
+https://cdn.changes.tg/gifts/models/Easter%20Egg/png/Eggmoji.png
+https://cdn.changes.tg/gifts/models/Easter%20Egg/Eggmoji.tgs
+
+ElectricSkull
+https://cdn.changes.tg/gifts/models/Electric%20Skull/png/Polka%20Dead.png
+https://cdn.changes.tg/gifts/models/Electric%20Skull/Polka%20Dead.tgs
+
+EternalCandle
+https://cdn.changes.tg/gifts/models/Eternal%20Candle/png/Carnation.png
+https://cdn.changes.tg/gifts/models/Eternal%20Candle/Carnation.tgs
+
+EvilEye
+https://cdn.changes.tg/gifts/models/Evil%20Eye/png/Bloodshot.png
+https://cdn.changes.tg/gifts/models/Evil%20Eye/Bloodshot.tgs
+
+FaithAmulet
+https://cdn.changes.tg/gifts/models/Faith%20Amulet/png/Bronze%20Tower.png
+https://cdn.changes.tg/gifts/models/Faith%20Amulet/Bronze%20Tower.tgs
+
+FinePen
+https://cdn.changes.tg/gifts/models/Fine%20Pen/png/Survivalist.png
+https://cdn.changes.tg/gifts/models/Fine%20Pen/Survivalist.tgs
+
+FlyingBroom
+https://cdn.changes.tg/gifts/models/Flying%20Broom/png/Colorless.png
+https://cdn.changes.tg/gifts/models/Flying%20Broom/Colorless.tgs
+
+FreshSocks
+https://cdn.changes.tg/gifts/models/Fresh%20Socks/png/Goldfinger.png
+https://cdn.changes.tg/gifts/models/Fresh%20Socks/Goldfinger.tgs
+
+GemSignet
+https://cdn.changes.tg/gifts/models/Gem%20Signet/png/Helios.png
+https://cdn.changes.tg/gifts/models/Gem%20Signet/Helios.tgs
+
+GenieLamp
+https://cdn.changes.tg/gifts/models/Genie%20Lamp/png/Mystic%20Aura.png
+https://cdn.changes.tg/gifts/models/Genie%20Lamp/Mystic%20Aura.tgs
+
+GingerCookie
+https://cdn.changes.tg/gifts/models/Ginger%20Cookie/png/Pink%20Molasses.png
+https://cdn.changes.tg/gifts/models/Ginger%20Cookie/Pink%20Molasses.tgs
+
+HangingStar
+https://cdn.changes.tg/gifts/models/Hanging%20Star/png/Rainbows.png
+https://cdn.changes.tg/gifts/models/Hanging%20Star/Rainbows.tgs
+
+HappyBrownie
+https://cdn.changes.tg/gifts/models/Happy%20Brownie/png/Blobfish.png
+https://cdn.changes.tg/gifts/models/Happy%20Brownie/Blobfish.tgs
+
+HeroicHelmet
+https://cdn.changes.tg/gifts/models/Heroic%20Helmet/png/Gladiator.png
+https://cdn.changes.tg/gifts/models/Heroic%20Helmet/Gladiator.tgs
+
+HexPot
+https://cdn.changes.tg/gifts/models/Hex%20Pot/png/Halloween%20Brew.png
+https://cdn.changes.tg/gifts/models/Hex%20Pot/Halloween%20Brew.tgs
+
+HoarseHorse
+https://cdn.changes.tg/gifts/models/Hoarse%20Horse/png/Deadline.png
+https://cdn.changes.tg/gifts/models/Hoarse%20Horse/Deadline.tgs
+
+HolidayDrink
+https://cdn.changes.tg/gifts/models/Holiday%20Drink/png/Kiwi%20Box.png
+https://cdn.changes.tg/gifts/models/Holiday%20Drink/Kiwi%20Box.tgs
+
+HomemadeCake
+https://cdn.changes.tg/gifts/models/Homemade%20Cake/png/Choco%20Dream.png
+https://cdn.changes.tg/gifts/models/Homemade%20Cake/Choco%20Dream.tgs
+
+HypnoLollipop
+https://cdn.changes.tg/gifts/models/Hypno%20Lollipop/png/Summer%20Bliss.png
+https://cdn.changes.tg/gifts/models/Hypno%20Lollipop/Summer%20Bliss.tgs
+
+IceCream
+https://cdn.changes.tg/gifts/models/Ice%20Cream/png/Strawberry.png
+https://cdn.changes.tg/gifts/models/Ice%20Cream/Strawberry.tgs
+
+InputKey
+https://cdn.changes.tg/gifts/models/Input%20Key/png/Switch.png
+https://cdn.changes.tg/gifts/models/Input%20Key/Switch.tgs
+
+InstantRamen
+https://cdn.changes.tg/gifts/models/Instant%20Ramen/png/Shrimp.png
+https://cdn.changes.tg/gifts/models/Instant%20Ramen/Shrimp.tgs
+
+IntelligenceCup
+https://cdn.changes.tg/gifts/models/Intelligence%20Cup/png/Gold.png
+https://cdn.changes.tg/gifts/models/Intelligence%20Cup/Gold.tgs
+
+IonicDryer
+https://cdn.changes.tg/gifts/models/Ionic%20Dryer/png/Catwalk.png
+https://cdn.changes.tg/gifts/models/Ionic%20Dryer/Catwalk.tgs
+
+JackintheBox
+https://cdn.changes.tg/gifts/models/Jack-in-the-Box/png/Cat%20House.png
+https://cdn.changes.tg/gifts/models/Jack-in-the-Box/Cat%20House.tgs
+
+JellyBunny
+https://cdn.changes.tg/gifts/models/Jelly%20Bunny/png/Sticky%20Red.png
+https://cdn.changes.tg/gifts/models/Jelly%20Bunny/Sticky%20Red.tgs
+
+JesterHat
+https://cdn.changes.tg/gifts/models/Jester%20Hat/png/Motley%20Fool.png
+https://cdn.changes.tg/gifts/models/Jester%20Hat/Motley%20Fool.tgs
+
+JingleBells
+https://cdn.changes.tg/gifts/models/Jingle%20Bells/png/Fire%20and%20Ice.png
+https://cdn.changes.tg/gifts/models/Jingle%20Bells/Fire%20and%20Ice.tgs
+
+JollyChimp
+https://cdn.changes.tg/gifts/models/Jolly%20Chimp/png/Grayscale.png
+https://cdn.changes.tg/gifts/models/Jolly%20Chimp/Grayscale.tgs
+
+JoyfulBundle
+https://cdn.changes.tg/gifts/models/Joyful%20Bundle/png/Pure%20Gold.png
+https://cdn.changes.tg/gifts/models/Joyful%20Bundle/Pure%20Gold.tgs
+
+KhabibsPapakha
+https://cdn.changes.tg/gifts/models/Khabib%27s%20Papakha/png/Tradition.png
+https://cdn.changes.tg/gifts/models/Khabib%27s%20Papakha/Tradition.tgs
+
+KissedFrog
+https://cdn.changes.tg/gifts/models/Kissed%20Frog/png/Lily%20Pond.png
+https://cdn.changes.tg/gifts/models/Kissed%20Frog/Lily%20Pond.tgs
+
+LibertyFigure
+https://cdn.changes.tg/gifts/models/Liberty%20Figure/png/Marilyn.png
+https://cdn.changes.tg/gifts/models/Liberty%20Figure/Marilyn.tgs
+
+LightSword
+https://cdn.changes.tg/gifts/models/Light%20Sword/png/Low%20Battery.png
+https://cdn.changes.tg/gifts/models/Light%20Sword/Low%20Battery.tgs
+
+LolPop
+https://cdn.changes.tg/gifts/models/Lol%20Pop/png/Mandarin.png
+https://cdn.changes.tg/gifts/models/Lol%20Pop/Mandarin.tgs
+
+LootBag
+https://cdn.changes.tg/gifts/models/Loot%20Bag/png/Boulevard.png
+https://cdn.changes.tg/gifts/models/Loot%20Bag/Boulevard.tgs
+
+LoveCandle
+https://cdn.changes.tg/gifts/models/Love%20Candle/png/Midnight%20Rose.png
+https://cdn.changes.tg/gifts/models/Love%20Candle/Midnight%20Rose.tgs
+
+LowRider
+https://cdn.changes.tg/gifts/models/Low%20Rider/png/Green%20DeVille.png
+https://cdn.changes.tg/gifts/models/Low%20Rider/Green%20DeVille.tgs
+
+LuckyLocket
+https://cdn.changes.tg/gifts/models/Lucky%20Locket/png/TG%20Couple.png
+https://cdn.changes.tg/gifts/models/Lucky%20Locket/TG%20Couple.tgs
+
+LunarSnake
+https://cdn.changes.tg/gifts/models/Lunar%20Snake/png/Blizzard.png
+https://cdn.changes.tg/gifts/models/Lunar%20Snake/Blizzard.tgs
+
+LushBouquet
+https://cdn.changes.tg/gifts/models/Lush%20Bouquet/png/Berries.png
+https://cdn.changes.tg/gifts/models/Lush%20Bouquet/Berries.tgs
+
+MadPumpkin
+https://cdn.changes.tg/gifts/models/Mad%20Pumpkin/png/Ha-Harvest.png
+https://cdn.changes.tg/gifts/models/Mad%20Pumpkin/Ha-Harvest.tgs
+
+MightyArm
+https://cdn.changes.tg/gifts/models/Mighty%20Arm/png/Frankenstein.png
+https://cdn.changes.tg/gifts/models/Mighty%20Arm/Frankenstein.tgs
+
+MiniOscar
+https://cdn.changes.tg/gifts/models/Mini%20Oscar/png/Boulevard.png
+https://cdn.changes.tg/gifts/models/Mini%20Oscar/Boulevard.tgs
+
+MirageLamp
+https://cdn.changes.tg/gifts/models/Mirage%20Lamp/png/Warm%20Pixel.png
+https://cdn.changes.tg/gifts/models/Mirage%20Lamp/Warm%20Pixel.tgs
+
+MoneyPot
+https://cdn.changes.tg/gifts/models/Money%20Pot/png/Lucky%20Duck.png
+https://cdn.changes.tg/gifts/models/Money%20Pot/Lucky%20Duck.tgs
+
+MoodPack
+https://cdn.changes.tg/gifts/models/Mood%20Pack/png/Proton%20Pack.png
+https://cdn.changes.tg/gifts/models/Mood%20Pack/Proton%20Pack.tgs
+
+MoonPendant
+https://cdn.changes.tg/gifts/models/Moon%20Pendant/png/Silver%20Moon.png
+https://cdn.changes.tg/gifts/models/Moon%20Pendant/Silver%20Moon.tgs
+
+MousseCake
+https://cdn.changes.tg/gifts/models/Mousse%20Cake/png/Starry%20Night.png
+https://cdn.changes.tg/gifts/models/Mousse%20Cake/Starry%20Night.tgs
+
+MythMask
+https://cdn.changes.tg/gifts/models/Myth%20Mask/png/Dark%20Knight.png
+https://cdn.changes.tg/gifts/models/Myth%20Mask/Dark%20Knight.tgs
+
+NailBracelet
+https://cdn.changes.tg/gifts/models/Nail%20Bracelet/png/X-Ray.png
+https://cdn.changes.tg/gifts/models/Nail%20Bracelet/X-Ray.tgs
+
+NekoHelmet
+https://cdn.changes.tg/gifts/models/Neko%20Helmet/png/Grey%20Shark.png
+https://cdn.changes.tg/gifts/models/Neko%20Helmet/Grey%20Shark.tgs
+
+PartySparkler
+https://cdn.changes.tg/gifts/models/Party%20Sparkler/png/Inverted.png
+https://cdn.changes.tg/gifts/models/Party%20Sparkler/Inverted.tgs
+
+PerfumeBottle
+https://cdn.changes.tg/gifts/models/Perfume%20Bottle/png/Madmoiselle.png
+https://cdn.changes.tg/gifts/models/Perfume%20Bottle/Madmoiselle.tgs
+
+PetSnake
+https://cdn.changes.tg/gifts/models/Pet%20Snake/png/Rainbow.png
+https://cdn.changes.tg/gifts/models/Pet%20Snake/Rainbow.tgs
+
+PoolFloat
+https://cdn.changes.tg/gifts/models/Pool%20Float/png/Luxury%20Yacht.png
+https://cdn.changes.tg/gifts/models/Pool%20Float/Luxury%20Yacht.tgs
+
+PrettyPosy
+https://cdn.changes.tg/gifts/models/Pretty%20Posy/png/Forester.png
+https://cdn.changes.tg/gifts/models/Pretty%20Posy/Forester.tgs
+
+RareBird
+https://cdn.changes.tg/gifts/models/Rare%20Bird/png/Zombie%20Rider.png
+https://cdn.changes.tg/gifts/models/Rare%20Bird/Zombie%20Rider.tgs
+
+RecordPlayer
+https://cdn.changes.tg/gifts/models/Record%20Player/png/Yellow%20Line.png
+https://cdn.changes.tg/gifts/models/Record%20Player/Yellow%20Line.tgs
+
+RestlessJar
+https://cdn.changes.tg/gifts/models/Restless%20Jar/png/Pop%20Art.png
+https://cdn.changes.tg/gifts/models/Restless%20Jar/Pop%20Art.tgs
+
+SakuraFlower
+https://cdn.changes.tg/gifts/models/Sakura%20Flower/png/Noctivis.png
+https://cdn.changes.tg/gifts/models/Sakura%20Flower/Noctivis.tgs
+
+SantaHat
+https://cdn.changes.tg/gifts/models/Santa%20Hat/png/Frosted%20Sun.png
+https://cdn.changes.tg/gifts/models/Santa%20Hat/Frosted%20Sun.tgs
+
+ScaredCat
+https://cdn.changes.tg/gifts/models/Scared%20Cat/png/Salem.png
+https://cdn.changes.tg/gifts/models/Scared%20Cat/Salem.tgs
+
+SharpTongue
+https://cdn.changes.tg/gifts/models/Sharp%20Tongue/png/Sour%20Bite.png
+https://cdn.changes.tg/gifts/models/Sharp%20Tongue/Sour%20Bite.tgs
+
+SignetRing
+https://cdn.changes.tg/gifts/models/Signet%20Ring/png/Platinum.png
+https://cdn.changes.tg/gifts/models/Signet%20Ring/Platinum.tgs
+
+SkullFlower
+https://cdn.changes.tg/gifts/models/Skull%20Flower/png/Secret%20Sprout.png
+https://cdn.changes.tg/gifts/models/Skull%20Flower/Secret%20Sprout.tgs
+
+SkyStilettos
+https://cdn.changes.tg/gifts/models/Sky%20Stilettos/png/Pixie%20Dust.png
+https://cdn.changes.tg/gifts/models/Sky%20Stilettos/Pixie%20Dust.tgs
+
+SleighBell
+https://cdn.changes.tg/gifts/models/Sleigh%20Bell/png/Last%20Player.png
+https://cdn.changes.tg/gifts/models/Sleigh%20Bell/Last%20Player.tgs
+
+SnakeBox
+https://cdn.changes.tg/gifts/models/Snake%20Box/png/Cotton%20Candy.png
+https://cdn.changes.tg/gifts/models/Snake%20Box/Cotton%20Candy.tgs
+
+SnoopCigar
+https://cdn.changes.tg/gifts/models/Snoop%20Cigar/png/The%20King.png
+https://cdn.changes.tg/gifts/models/Snoop%20Cigar/The%20King.tgs
+
+SnowGlobe
+https://cdn.changes.tg/gifts/models/Snow%20Globe/png/Baobab.png
+https://cdn.changes.tg/gifts/models/Snow%20Globe/Baobab.tgs
+
+SnowMittens
+https://cdn.changes.tg/gifts/models/Snow%20Mittens/png/Alpine%20Fern.png
+https://cdn.changes.tg/gifts/models/Snow%20Mittens/Alpine%20Fern.tgs
+
+SpicedWine
+https://cdn.changes.tg/gifts/models/Spiced%20Wine/png/Greenwein.png
+https://cdn.changes.tg/gifts/models/Spiced%20Wine/Greenwein.tgs
+
+SpringBasket
+https://cdn.changes.tg/gifts/models/Spring%20Basket/png/Sushi%20Neko.png
+https://cdn.changes.tg/gifts/models/Spring%20Basket/Sushi%20Neko.tgs
+
+SpyAgaric
+https://cdn.changes.tg/gifts/models/Spy%20Agaric/png/Acidic.png
+https://cdn.changes.tg/gifts/models/Spy%20Agaric/Acidic.tgs
+
+StarNotepad
+https://cdn.changes.tg/gifts/models/Star%20Notepad/png/Skies%20Above.png
+https://cdn.changes.tg/gifts/models/Star%20Notepad/Skies%20Above.tgs
+
+StellarRocket
+https://cdn.changes.tg/gifts/models/Stellar%20Rocket/png/Jet%20Bike.png
+https://cdn.changes.tg/gifts/models/Stellar%20Rocket/Jet%20Bike.tgs
+
+SurgeBoard
+https://cdn.changes.tg/gifts/models/Surge%20Board/png/Duke.png
+https://cdn.changes.tg/gifts/models/Surge%20Board/Duke.tgs
+
+SwagBag
+https://cdn.changes.tg/gifts/models/Swag%20Bag/png/Platinum%20Drip.png
+https://cdn.changes.tg/gifts/models/Swag%20Bag/Platinum%20Drip.tgs
+
+SwissWatch
+https://cdn.changes.tg/gifts/models/Swiss%20Watch/png/Royal%20Purple.png
+https://cdn.changes.tg/gifts/models/Swiss%20Watch/Royal%20Purple.tgs
+
+TamaGadget
+https://cdn.changes.tg/gifts/models/Tama%20Gadget/png/Peach.png
+https://cdn.changes.tg/gifts/models/Tama%20Gadget/Peach.tgs
+
+TimelessBook
+https://cdn.changes.tg/gifts/models/Timeless%20Book/png/Death%20Note.png
+https://cdn.changes.tg/gifts/models/Timeless%20Book/Death%20Note.tgs
+
+TopHat
+https://cdn.changes.tg/gifts/models/Top%20Hat/png/Celestial.png
+https://cdn.changes.tg/gifts/models/Top%20Hat/Celestial.tgs
+
+ToyBear
+https://cdn.changes.tg/gifts/models/Toy%20Bear/png/Coral%20Reef.png
+https://cdn.changes.tg/gifts/models/Toy%20Bear/Coral%20Reef.tgs
+
+TrappedHeart
+https://cdn.changes.tg/gifts/models/Trapped%20Heart/png/Silver.png
+https://cdn.changes.tg/gifts/models/Trapped%20Heart/Silver.tgs
+
+UFCStrike
+https://cdn.changes.tg/gifts/models/UFC%20Strike/png/Gold%20Topuria.png
+https://cdn.changes.tg/gifts/models/UFC%20Strike/Gold%20Topuria.tgs
+
+ValentineBox
+https://cdn.changes.tg/gifts/models/Valentine%20Box/png/Infinity.png
+https://cdn.changes.tg/gifts/models/Valentine%20Box/Infinity.tgs
+
+ViceCream
+https://cdn.changes.tg/gifts/models/Vice%20Cream/png/Tralashark.png
+https://cdn.changes.tg/gifts/models/Vice%20Cream/Tralashark.tgs
+
+VictoryMedal
+https://cdn.changes.tg/gifts/models/Victory%20Medal/png/Nice%20Try.png
+https://cdn.changes.tg/gifts/models/Victory%20Medal/Nice%20Try.tgs
+
+VintageCigar
+https://cdn.changes.tg/gifts/models/Vintage%20Cigar/png/The%20Gentleman.png
+https://cdn.changes.tg/gifts/models/Vintage%20Cigar/The%20Gentleman.tgs
+
+VoodooDoll
+https://cdn.changes.tg/gifts/models/Voodoo%20Doll/png/Emo%20Curse.png
+https://cdn.changes.tg/gifts/models/Voodoo%20Doll/Emo%20Curse.tgs
+
+WestsideSign
+https://cdn.changes.tg/gifts/models/Westside%20Sign/png/Dogg.png
+https://cdn.changes.tg/gifts/models/Westside%20Sign/Dogg.tgs
+
+WhipCupcake
+https://cdn.changes.tg/gifts/models/Whip%20Cupcake/png/Circus.png
+https://cdn.changes.tg/gifts/models/Whip%20Cupcake/Circus.tgs
+
+WinterWreath
+https://cdn.changes.tg/gifts/models/Winter%20Wreath/png/Chocolate.png
+https://cdn.changes.tg/gifts/models/Winter%20Wreath/Chocolate.tgs
+
+WitchHat
+https://cdn.changes.tg/gifts/models/Witch%20Hat/png/Bat%20Swarm.png
+https://cdn.changes.tg/gifts/models/Witch%20Hat/Bat%20Swarm.tgs
+
+XmasStocking
+https://cdn.changes.tg/gifts/models/Xmas%20Stocking/png/Little%20Mouse.png
+https://cdn.changes.tg/gifts/models/Xmas%20Stocking/Little%20Mouse.tgs

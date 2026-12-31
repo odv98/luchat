@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#151b34" />
+    <title>Ludka • Офлайн-демо</title>
+    <link rel="icon" href="./favicon.svg" />
+  <link rel="stylesheet" href="./ludka.css"></head>
+  <body>
+    <noscript>Для запуска игры включите JavaScript в браузере.</noscript>
+    <div class="snowfield" aria-hidden="true"></div>
+    <div id="intro" role="status" aria-label="Загружается Ludka">
+      <div class="system" aria-hidden="true">
+        <div class="orbit"><img src="./pepe.webp" alt=""></div>
+        <div class="orbit"><img src="./cap.webp" alt=""></div>
+        <div class="orbit"><img src="./heart.webp" alt=""></div>
+      </div>
+      <b class="brand"><img src="./brand.svg" alt="Ludka"></b><div class="loader"></div>
+      <div class="boot-tip">Если игра не запускается, откройте её в браузере с включённым JavaScript.<br><a href="">Повторить загрузку</a></div>
+    </div>
+    <header>
+      <div class="container top">
+        <button class="logo" data-go="games" aria-label="Ludka">
+          <img src="./brand.svg" alt="Ludka" />
+        </button>
+        <nav id="menu" aria-label="Разделы"></nav>
+        <div id="account"></div>
+      </div>
+      <div class="lights" aria-hidden="true"></div>
+    </header>
+    <main class="container" id="main"><div class="empty">Загрузка арены…</div></main>
+    <section id="gamePage" class="game-page" hidden></section>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+
+    <script>
+      window.assetMap = {};
+      function loadError(file) {
+        const intro = document.getElementById('intro');
+        if (intro) intro.remove();
+        document.getElementById('main').textContent =
+          'Не загрузился файл ' + file + '. Проверьте, что все файлы из архива лежат рядом с index.html.';
+      }
+    </script>
+    <script src="./database.js" onerror="loadError('database.js')"></script>
+    <script src="./player.js" onerror="loadError('player.js')"></script>
+    <script src="./engine.js" onerror="loadError('engine.js')"></script>
+    <script src="./art-01.js" onerror="loadError('art-01.js')"></script>
+    <script src="./art-02.js" onerror="loadError('art-02.js')"></script>
+    <script src="./art-03.js" onerror="loadError('art-03.js')"></script>
+    <script src="./art-04.js" onerror="loadError('art-04.js')"></script>
+    <script src="./art-05.js" onerror="loadError('art-05.js')"></script>
+    <script src="./art-06.js" onerror="loadError('art-06.js')"></script>
+    <script src="./art-07.js" onerror="loadError('art-07.js')"></script>
+    <script src="./art-08.js" onerror="loadError('art-08.js')"></script>
+    <script src="./art-09.js" onerror="loadError('art-09.js')"></script>
+    <script src="./art-10.js" onerror="loadError('art-10.js')"></script>
+    <script src="./art-11.js" onerror="loadError('art-11.js')"></script>
+    <script src="./art-12.js" onerror="loadError('art-12.js')"></script>
+    <script src="./game.js" onerror="loadError('game.js')"></script>
+  </body>
+</html>
